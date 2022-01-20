@@ -1,4 +1,4 @@
-![R](https://www.r-project.org/logo/Rlogo.png){: height="120px" width="120px"}
+![R](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/R_logo.svg/310px-R_logo.svg.png)
 
 * [ggplot2: Elegant Graphics for Data Analysis.](https://ggplot2-book.org/index.html). Hadley Wickham, Danielle Navarro, and Thomas Lin Pedersen.
 * [Solutions to ggplot2: Elegant Graphics for Data Analysis](https://ggplot2-book-solutions-3ed.netlify.app/index.html). Howard Baek.
