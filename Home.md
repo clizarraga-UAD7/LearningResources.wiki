@@ -2,7 +2,7 @@
 
 ![](https://github.com/trekhleb/homemade-machine-learning/blob/master/images/machine-learning-map.png)
 
-Here you will a collection of resources for learning about Data Science Topics.
+Here you will a collection of digital resources for helping to learn about a variety of Data Science Topics.
 
-* Digital Reources
+
 
