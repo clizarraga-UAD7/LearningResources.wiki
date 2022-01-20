@@ -9,4 +9,7 @@ Here you will find a collection of digital resources for helping to learn about 
 * [Probability & Statistics](https://github.com/clizarraga-UAD7/LeaningResources/wiki/Probability-&-Statistics)
 * [Machine Learning](https://github.com/clizarraga-UAD7/LeaningResources/wiki/Machine-Learning)
 
+* [General Data Science](https://github.com/clizarraga-UAD7/LeaningResources/wiki/General-Data-Science)
+
+
 
