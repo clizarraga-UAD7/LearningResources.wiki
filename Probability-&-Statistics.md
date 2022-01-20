@@ -1,4 +1,5 @@
 ![Probability & Statistics](https://upload.wikimedia.org/wikipedia/commons/7/77/Nuvola_apps_atlantik.png)
+
 A list of some available resources.
 
 * [Modern Statistics with R](http://www.modernstatisticswithr.com/). Mans Thulin.
