@@ -4,5 +4,5 @@
 
 Here you will a collection of digital resources for helping to learn about a variety of Data Science Topics.
 
-
+* [R Programming Language](https://github.com/clizarraga-UAD7/LeaningResources/wiki/R-Programming-Language) 
 
