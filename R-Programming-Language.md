@@ -9,4 +9,4 @@
 * [R for Data Science](https://r4ds.had.co.nz/). Hadley Wickham, Garrett Golemund
 * [R for Data Science: Exercise Solutions](https://jrnold.github.io/r4ds-exercise-solutions/). Jeffery B. Arnold.
 * [R Cookbook](https://rc2e.com/). James D. Long and Paul Teetor.
-* ![https://r-graphics.org/](R Graphics Cookbook). Winston Chang. 
+* [R Graphics Cookbook](https://r-graphics.org/). Winston Chang. 
