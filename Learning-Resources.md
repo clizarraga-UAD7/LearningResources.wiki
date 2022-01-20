@@ -8,8 +8,6 @@ Here you will find a collection of digital resources for helping to learn about 
 * [Python Programming Language](https://github.com/clizarraga-UAD7/LeaningResources/wiki/Python-Programming-Language)
 * [Probability & Statistics](https://github.com/clizarraga-UAD7/LeaningResources/wiki/Probability-&-Statistics)
 * [Machine Learning](https://github.com/clizarraga-UAD7/LeaningResources/wiki/Machine-Learning)
-* [GEneral Data Science 2](https://github.com/clizarraga-UAD7/LeaningResources/wiki/General-Data-Science-2)
-
 * [General Data Science](https://github.com/clizarraga-UAD7/LeaningResources/wiki/General-Data-Science)
 
 
