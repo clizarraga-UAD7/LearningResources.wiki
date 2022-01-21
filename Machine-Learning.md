@@ -1,7 +1,11 @@
 
 ![Machine Learning](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Kernel_Machine.svg/320px-Kernel_Machine.svg.png)
 
-Available resources:
+Available resources online.
+
+
+***
+
 
 * [Pattern Recognition and Machine Learning](https://www.microsoft.com/en-us/research/publication/pattern-recognition-machine-learning/). Christopher Bishop. 
 * [Statistics and Machine Learning in Python](https://duchesnay.github.io/pystatsml/). Edouard Duchesnay, Tommy Löfstedt, Feki Younes.
