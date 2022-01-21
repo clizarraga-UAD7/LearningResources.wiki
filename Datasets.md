@@ -8,5 +8,5 @@ A curated list of common datasets used in data science.
 ***
 
 
-* [Kagge Datasets](https://www.kaggle.com/datasets)
+* [Kaggle Datasets](https://www.kaggle.com/datasets)
 * [Papers with code Datasets](https://paperswithcode.com/datasets)
