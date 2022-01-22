@@ -14,4 +14,4 @@ Here you will find a collection of digital resources for helping to learn about 
 * [General Data Science](https://github.com/clizarraga-UAD7/LeaningResources/wiki/General-Data-Science)
 * [Machine Learning](https://github.com/clizarraga-UAD7/LeaningResources/wiki/Machine-Learning)
 * [Probability & Statistics](https://github.com/clizarraga-UAD7/LeaningResources/wiki/Probability-&-Statistics)
-
+* [Reproducible Research](https://github.com/clizarraga-UAD7/LearningResources/wiki/Reproducible-Research)
