@@ -22,4 +22,5 @@ Available resources online.
 * [Natural Language Processing with Python](https://www.nltk.org/book/). Steven Bird, Ewan Klein, and Edward Loper.
 * [Dive into Deep Learning. Interactive deep learning book with code, math, and discussions](https://d2l.ai/index.html). Various authors.
 * [Introduction to Machine Learning with Python](https://github.com/amueller/introduction_to_ml_with_python). Andreas Muller and Sarah Guido.
- 
+* [Hands-on in Machine Learning with Scikit-Learn, Keras & Tensorflow](https://github.com/ageron/handson-ml2)(Jupyter Notebooks). Aurélien Géron.
+
