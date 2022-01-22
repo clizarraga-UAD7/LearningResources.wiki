@@ -20,5 +20,6 @@ Available resources online.
 * [Python Machine Learning. Machine Learning and Deep Learning with Python, scikit-learn and Tensorflow 2](https://github.com/rasbt/python-machine-learning-book-3rd-edition). Sebastian Raschka and Vahid Mirkalili. 
 * [Machine Learning from Scratch. Derivations in Concepts and Code](https://dafriedman97.github.io/mlbook/content/introduction.html). Danny Friedman.
 * [Natural Language Processing with Python](https://www.nltk.org/book/). Steven Bird, Ewan Klein, and Edward Loper.
-* [Dive into Deep Learning. Interactive deep learning book with code, math, and discussions](https://d2l.ai/index.html). Various authors. 
+* [Dive into Deep Learning. Interactive deep learning book with code, math, and discussions](https://d2l.ai/index.html). Various authors.
+* [Introduction to Machine Learning with Python](https://github.com/amueller/introduction_to_ml_with_python). Andreas Muller and Sarah Guido.
  
