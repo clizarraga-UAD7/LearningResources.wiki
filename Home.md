@@ -6,6 +6,7 @@ Welcome to the LearningResources wiki!
 
 Here you will find a collection of digital resources for helping to learn about a variety of Data Science Topics.
 
+* [Datasets](https://github.com/clizarraga-UAD7/LearningResources/wiki/Datasets)
 * [Julia Programming Language](https://github.com/clizarraga-UAD7/LearningResources/wiki/Julia-Programming-Language)
 * [Python Programming Language](https://github.com/clizarraga-UAD7/LeaningResources/wiki/Python-Programming-Language)
 * [R Programming Language](https://github.com/clizarraga-UAD7/LeaningResources/wiki/R-Programming-Language) 
