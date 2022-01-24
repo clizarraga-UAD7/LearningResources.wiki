@@ -15,3 +15,11 @@ Here you will find a collection of digital resources for helping to learn about 
 * [Machine Learning](https://github.com/clizarraga-UAD7/LeaningResources/wiki/Machine-Learning)
 * [Probability & Statistics](https://github.com/clizarraga-UAD7/LeaningResources/wiki/Probability-&-Statistics)
 * [Reproducible Research](https://github.com/clizarraga-UAD7/LearningResources/wiki/Reproducible-Research)
+
+
+***
+
+Created: 01/22/2022 (C. Lizarraga); 
+Last update: 01/23/2022 (C. Lizarraga)
+
+<img src="https://datascience.arizona.edu/sites/default/files/footer-logo.png" width="256">
