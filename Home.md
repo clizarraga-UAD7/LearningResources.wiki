@@ -1,3 +1,5 @@
+No longer maintained. Moved to [UA DATA7 Gihub](https://github.com/ua-data7/LearningResources/wiki)
+
 Welcome to the LearningResources wiki!
 
 # Welcome to the Learning Resources Wiki!
